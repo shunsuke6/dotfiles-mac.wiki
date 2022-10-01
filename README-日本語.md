@@ -114,7 +114,7 @@ vi +packersync
 ```
 
 もし PackerSync の実行で UI が止まるなら
-[この Wiki](https://github.com/shunsuke6/dotfiles-mac/wiki/Packer-freezes-on-Mac-OS)
+[この Wiki](https://github.com/shunsuke6/dotfiles-mac/wiki/Mac-OS%E3%81%A7%E3%81%AEPakcer%E3%81%AE%E3%83%95%E3%83%AA%E3%83%BC%E3%82%BA%E8%A7%A3%E6%B6%88)
 を見て下さい。
 
 ## アプリのインストール
